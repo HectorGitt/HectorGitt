@@ -3,7 +3,7 @@
 <h3 align="center">Systems engineer · Full-stack architect · First Class Honours, Agricultural & Environmental Engineering</h3>
 
 <p align="center">
-  I build systems that have to obey physics as well as a spec: routing engines, telemetry pipelines, agent networks and engineering simulators.
+  I build systems that have to obey physics as well as a spec: 3D/VR engineering simulators, deterministic applied-AI tools, routing engines and telemetry pipelines.
 </p>
 
 <p align="center">
@@ -17,10 +17,10 @@
 
 ### About
 
-- 🏢 **Now:** Lead full-stack & infrastructure engineer at **Peepalytics**: Airflow/Kafka ETL (60x faster), RAG and multi-agent systems on AWS (98.7% lower retrieval latency).
-- 🚜 **Building:** **[Solidify](https://solidify.studio)**, interactive 3D cutaways of tractors and farm machinery with live engineering calculations.
-- 🎓 **Background:** First Class Honours, top of the department, Agricultural & Environmental Engineering, OAU.
-- 🔭 **Looking for:** doctoral research in robotics, perception and autonomy (2027 entry), and software roles where optimisation and reliability matter.
+- 🏢 **Now:** Lead full-stack & infrastructure engineer at **Peepalytics** — Airflow/Kafka ETL (60x faster), RAG and multi-agent systems on AWS (98.7% lower retrieval latency, 99.9% reliability).
+- 🛠️ **Building:** **[Solidify](https://solidify.studio)** (95 physics-driven 3D/VR machines, Gemini Create in 3D, and the open `.slfy` format), **[Haven](https://haven-spray-diary.web.app/)** (offline hybrid-AI spray diary & safe-harvest calculator), and **[BatchGuard](https://devpost.com/software/batchguard)** (Jira Rovo food-safety & SHE agent for dairy plants).
+- 🎓 **Background:** First Class Honours, Overall Best Graduating Student, Agricultural & Environmental Engineering, OAU.
+- 🔭 **Looking for:** doctoral or thesis-based master's research in robotics, perception and autonomous systems (2027 entry), and software roles where optimisation and reliability matter.
 
 ---
 
@@ -28,13 +28,12 @@
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **🚜 [Solidify](https://solidify.studio)** | 66 interactive 3D cutaways across 12 tractor systems. Slice, explode and run each machine while the calculation behind every motion updates live. | `TypeScript` `three.js` `R3F` |
+| **🚜 [Solidify](https://solidify.studio)** | 95 hand-built engineering rigs across 16 systems in 3D and Quest WebXR, with Gemini Create in 3D (relational assembly + cycle verification) and the open [`.slfy`](https://slfy.solidify.studio) format. ([Demo](https://youtu.be/guURp0dNtBA)) | `TypeScript` `R3F` `WebXR` `Gemini` |
+| **🌾 [Haven](https://haven-spray-diary.web.app/)** | Offline-first spray diary for smallholder farmers: on-device Gemini Nano + Cloud Gemini parse voice/text/bottle photos, while deterministic code computes safe-harvest & re-entry dates and QR crate passports. ([Demo](https://youtu.be/H6RgN9teuVY)) | `TypeScript` `PWA` `Gemini Nano` `Firebase` |
+| **🏭 [BatchGuard](https://devpost.com/software/batchguard)** | Assignable Atlassian Rovo & Forge food-safety and SHE agent in Jira for dairy plants: traces affected lots, models cold-store pallet warming, routes certified recovery tasks, and gates every Jira write on QA confirmation. ([Demo](https://youtu.be/_up04iU7wos)) | `TypeScript` `Forge` `Rovo` `Cloud Run` |
 | **🛰️ [EagleSight](https://github.com/HectorGitt/eagle-fleet-command)** | Fleet scheduling as a VRPTW mixed-integer program, plus a fluid-mechanics model over telemetry that predicts engine breakdown. | `Python` `OR-Tools` |
-| **🤖 [Enzo](https://github.com/HectorGitt/enzo)** | Career copilot. Ingests GitHub webhooks and uses agentic RAG to separate real wins from noise, keeping a resume and profile current. | `Python` `Gemini` `RAG` |
-| **🗺️ [Locus](https://github.com/HectorGitt/Locus)** | Seven specialised agents under one orchestrator (navigation, weather, hazards, language, search…) on Google ADK. | `Python` `Google ADK` |
+| **🌍 [Copernican](https://github.com/HectorGitt/copernican)** | Solar system and Earth simulator with Keplerian orbital mechanics and live NASA EONET natural-hazard data. | `three.js` `NASA EONET` |
 | **🇳🇬 [WatchWay](https://watchway.stabilty.com/)** | Crowdsourced registry of Nigerian infrastructure decay, ranked by hazard severity, with a per-state accountability tracker. | `TypeScript` `GIS` |
-| **🌍 [Copernican](https://github.com/HectorGitt/copernican)** | Solar system and Earth simulator with orbital mechanics and live NASA EONET hazard data. | `three.js` `NASA EONET` |
-| **🎙️ [Closetic](https://closetic.com)** | Wardrobe platform with a voice stylist on the OpenAI Realtime API. | `React` `FastAPI` |
 | **🧠 DoomDigest** | Chrome extension that summarises content on-device with Gemini Nano. | `JavaScript` `Chrome AI` |
 
 More in the [project index](https://deniyi.link/engineering).
