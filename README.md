@@ -20,7 +20,6 @@
 - 🏢 **Now:** Lead full-stack & infrastructure engineer at **Peepalytics** — Airflow/Kafka ETL (60x faster), RAG and multi-agent systems on AWS (98.7% lower retrieval latency, 99.9% reliability).
 - 🛠️ **Building:** **[Solidify](https://solidify.studio)** (95 physics-driven 3D/VR machines, Gemini Create in 3D, and the open `.slfy` format), **[Haven](https://haven-spray-diary.web.app/)** (offline hybrid-AI spray diary & safe-harvest calculator), and **[BatchGuard](https://devpost.com/software/batchguard)** (Jira Rovo food-safety & SHE agent for dairy plants).
 - 🎓 **Background:** First Class Honours, Overall Best Graduating Student, Agricultural & Environmental Engineering, OAU.
-- 🔭 **Looking for:** doctoral or thesis-based master's research in robotics, perception and autonomous systems (2027 entry), and software roles where optimisation and reliability matter.
 
 ---
 
