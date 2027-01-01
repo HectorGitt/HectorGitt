@@ -34,7 +34,6 @@
 | **🛰️ [EagleSight](https://github.com/HectorGitt/eagle-fleet-command)** | Fleet scheduling as a VRPTW mixed-integer program, plus a fluid-mechanics model over telemetry that predicts engine breakdown. | `Python` `OR-Tools` |
 | **🌍 [Copernican](https://github.com/HectorGitt/copernican)** | Solar system and Earth simulator with Keplerian orbital mechanics and live NASA EONET natural-hazard data. | `three.js` `NASA EONET` |
 | **🇳🇬 [WatchWay](https://watchway.stabilty.com/)** | Crowdsourced registry of Nigerian infrastructure decay, ranked by hazard severity, with a per-state accountability tracker. | `TypeScript` `GIS` |
-| **🧍 [Glance & Glamour](https://github.com/HectorGitt/glance-glamour)** | Virtual try-on turning a single photo into an orbitable 3D body mesh, backed by TripoSG image-to-3D inference behind FastAPI on CUDA. | `TypeScript` `R3F` `FastAPI` `CUDA` |
 
 More in the [project index](https://deniyi.link/engineering).
 
